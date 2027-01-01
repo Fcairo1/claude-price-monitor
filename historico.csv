@@ -1741,3 +1741,8 @@ data,hora,produto_id,loja,preco,disponivel,fonte
 2026-12-31,13:57,spartan-elixir,maisonviegas.com.br,179.00,sim,variante-nuvem
 2026-12-31,13:57,refill-vanilla-para-maquina-aroma,Ramim,219.00,sim,variante-id
 2026-12-31,13:57,parafusadeira-wap,Amazon,158.39,sim,amazon-json
+2027-01-01,14:04,creamy-eye-cream,Creamy,118.99,sim,api-vtex
+2027-01-01,14:04,creamy-eye-cream,Amazon,112.00,sim,amazon-json
+2027-01-01,14:04,corsario-maison-viegas,maisonviegas.com.br,169.00,sim,variante-nuvem
+2027-01-01,14:04,spartan-elixir,maisonviegas.com.br,179.00,sim,variante-nuvem
+2027-01-01,14:04,refill-vanilla-para-maquina-aroma,Ramim,219.00,sim,variante-id
