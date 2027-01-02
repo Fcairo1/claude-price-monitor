@@ -1746,3 +1746,12 @@ data,hora,produto_id,loja,preco,disponivel,fonte
 2027-01-01,14:04,corsario-maison-viegas,maisonviegas.com.br,169.00,sim,variante-nuvem
 2027-01-01,14:04,spartan-elixir,maisonviegas.com.br,179.00,sim,variante-nuvem
 2027-01-01,14:04,refill-vanilla-para-maquina-aroma,Ramim,219.00,sim,variante-id
+2027-01-02,12:57,creamy-eye-cream,Creamy,118.99,sim,api-vtex
+2027-01-02,12:57,creamy-eye-cream,Amazon,105.99,sim,amazon-json
+2027-01-02,12:57,fita-de-silicone-para-cicatriz,Amazon,69.99,sim,amazon-json
+2027-01-02,12:57,whey-adaptogen-chocomaltine-mensal,Amazon,189.46,sim,amazon-json
+2027-01-02,12:57,whey-concentrado-max-tit-baunilha,Amazon,162.30,sim,amazon-json
+2027-01-02,12:57,corsario-maison-viegas,maisonviegas.com.br,169.00,sim,variante-nuvem
+2027-01-02,12:57,spartan-elixir,maisonviegas.com.br,179.00,sim,variante-nuvem
+2027-01-02,12:57,refill-vanilla-para-maquina-aroma,Ramim,217.00,sim,variante-id
+2027-01-02,12:57,parafusadeira-wap,Amazon,158.39,sim,amazon-json
